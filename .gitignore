@@ -1,0 +1,20 @@
+.DS_Store
+
+# Keil/uVision generated output
+**/Objects/
+**/Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.map
+*.lst
+*.lnp
+*.dep
+*.build_log.htm
+
+# User-specific Keil files
+*.uvguix.*
+
+# Hidden Keil package backup/generated files
+**/.*@*
