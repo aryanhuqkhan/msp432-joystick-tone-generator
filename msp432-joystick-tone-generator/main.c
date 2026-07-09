@@ -1,4 +1,3 @@
-//Iyad shishnieh 101195071
 
 #include <stdint.h>
 #include "BSP.h"
