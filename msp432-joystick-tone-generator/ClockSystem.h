@@ -1,7 +1,6 @@
 // ClockSystem.h
 // Runs on MSP432
 // Change the clock frequency using the Clock System module.
-// Daniel Valvano
 // June 30, 2015
 
 /* This example accompanies the books
